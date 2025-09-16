@@ -1,0 +1,2 @@
+const supabaseUrl = 'https://lsufuojctvftclljkwyp.supabase.co'
+const supabaseKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxzdWZ1b2pjdHZmdGNsbGprd3lwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTc1ODkyODksImV4cCI6MjA3MzE2NTI4OX0.qMqzWkMO2lORUL8YPEBxU6YVGdjoDPjZaX9F8CVklMQ'
